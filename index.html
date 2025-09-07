@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>MiA Wedding</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="preload">
+
+  <!-- Floating Confetti Layer -->
+  <div id="confetti-layer" aria-hidden="true"></div>
+
+  <!-- Floating Quick Actions (optional) -->
+  <nav class="floating-actions">
+    <a href="#gallery" class="btn btn-pill">Album</a>
+    <a href="#calendar" class="btn btn-pill">Lịch</a>
+    <a href="#family" class="btn btn-pill">Gia đình</a>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header id="hero" class="hero section">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <div class="badge">Trân trọng kính mời</div>
+      <h1 class="couple" id="couple-names">MiA Wedding</h1>
+      <p class="date" id="wedding-date">—</p>
+
+      <div class="hero-photos" id="hero-photos">
+        <!-- 2 ảnh dọc sẽ render từ config -->
+      </div>
+
+      <a href="#countdown" class="btn btn-primary mt-16">Xem chi tiết</a>
+    </div>
+  </header>
+
+  <!-- ============ COUNTDOWN ============ -->
+  <section id="countdown" class="section section-ink">
+    <div class="container narrow">
+      <h2 class="section-title">Đếm ngược đến ngày cưới</h2>
+      <p id="event-location" class="muted"></p>
+
+      <div class="countdown" id="countdown-box" aria-live="polite">
+        <!-- render từ JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO ============ -->
+  <section id="video" class="section">
+    <div class="container narrow">
+      <div class="card">
+        <div class="media-16x9">
+          <iframe id="wedding-video" title="Wedding Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="section section-ink">
+    <div class="container">
+      <h2 class="section-title">Album Ảnh Cưới</h2>
+      <p class="muted mb-20">Những khoảnh khắc yêu thương</p>
+
+      <div class="grid gallery-grid" id="gallery-grid">
+        <!-- ảnh render từ config -->
+      </div>
+
+      <!-- lightbox đơn giản -->
+      <dialog id="lightbox">
+        <img id="lightbox-img" alt="Preview" />
+        <button id="lightbox-close" class="btn btn-light btn-sm">Đóng</button>
+      </dialog>
+    </div>
+  </section>
+
+  <!-- ============ CALENDAR ============ -->
+  <section id="calendar" class="section">
+    <div class="container narrow">
+      <h2 class="section-title">Lịch Sự Kiện</h2>
+
+      <div class="calendar card">
+        <div class="calendar-head">
+          <div class="dayname" id="cal-dayname">—</div>
+          <div class="bigday">
+            <span id="cal-day">--</span>
+            <small id="cal-month-year">--</small>
+          </div>
+        </div>
+        <div class="calendar-grid" id="calendar-grid">
+          <!-- ngày trong tháng render từ JS -->
+        </div>
+        <div class="calendar-foot">
+          <div class="time-badges" id="timeline">
+            <!-- mốc thời gian render từ config -->
+          </div>
+          <a id="map-link" class="btn btn-outline mt-12" target="_blank" rel="noopener">📍 Mở Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section id="story" class="section section-ink">
+    <div class="container">
+      <h2 class="section-title">Chuyện Tình Yêu</h2>
+      <div id="story-content" class="story">
+        <!-- đoạn văn + ảnh xen kẽ render từ config -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAMILY ============ -->
+  <section id="family" class="section">
+    <div class="container">
+      <h2 class="section-title">Gia Đình Hai Bên</h2>
+      <div class="grid family-grid" id="family-list">
+        <!-- card người thân render từ config -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer section-ink">
+    <div class="container narrow">
+      <p class="thanks">Xin chân thành cảm ơn sự hiện diện của Quý khách</p>
+      <p class="tiny">© MiA Wedding</p>
+    </div>
+  </footer>
+
+  <!-- Config & Scripts -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
